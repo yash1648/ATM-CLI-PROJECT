@@ -241,4 +241,4 @@ mvn clean package
 No license specified. If you intend to open-source this project, consider adding a `LICENSE` file (e.g., MIT, Apache-2.0) at the repository root.
 
 ## Last Updated
-2025-11-20
+2025-11-21
